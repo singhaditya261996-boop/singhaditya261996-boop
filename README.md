@@ -6,11 +6,10 @@ I like working out whether a problem needs AI at all. When it does, I want to kn
 
 ### Start here
 
-**[InvoiceAgent](https://github.com/singhaditya261996-boop/invoice-agent)** sorts the invoices that fail matching in accounts payable. Plain rules do the arithmetic, and a language model is used only to read and interpret text.
-[Try the demo](https://singhaditya261996-boop.github.io/invoice-agent/) or [read the case study](https://github.com/singhaditya261996-boop/invoice-agent/blob/main/docs/case-study.md).
-
-**[PM Workbench](https://github.com/singhaditya261996-boop/PM-Workbench)** turns project notes and files into findings you can trace back to a quote. The AI drafts, and a person makes the decisions.
-[Try the demo](https://singhaditya261996-boop.github.io/PM-Workbench/) or [read the case study](https://github.com/singhaditya261996-boop/PM-Workbench/blob/main/docs/case-study.md).
+| Project | What it does | See it |
+|---|---|---|
+| **[InvoiceAgent](https://github.com/singhaditya261996-boop/invoice-agent)** | Sorts the invoices that fail matching in accounts payable. Plain rules do the arithmetic, and a language model only reads and interprets text. | [Demo](https://singhaditya261996-boop.github.io/invoice-agent/)<br>[Case&nbsp;study](https://github.com/singhaditya261996-boop/invoice-agent/blob/main/docs/case-study.md) |
+| **[PM&nbsp;Workbench](https://github.com/singhaditya261996-boop/PM-Workbench)** | Turns project notes and files into findings you can trace back to a quote. The AI drafts, and a person makes the decisions. | [Demo](https://singhaditya261996-boop.github.io/PM-Workbench/)<br>[Case&nbsp;study](https://github.com/singhaditya261996-boop/PM-Workbench/blob/main/docs/case-study.md) |
 
 Both demos open in the browser, with nothing to install and no API key.
 
